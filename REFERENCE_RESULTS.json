@@ -1,0 +1,46 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 2,
+  "PASS": 0,
+  "PARTIAL": 2,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 2,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "arcx-color-role-2026-12-01",
+   "seal": "OMEGA-000001546",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_arcx_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PARTIAL",
+   "reasons": [
+    "weak_root_covers_first_file_only"
+   ],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "arcx2-object-centric-2026-12-02",
+   "seal": "OMEGA-000001659",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_arcx2_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PARTIAL",
+   "reasons": [
+    "weak_root_covers_first_file_only"
+   ],
+   "seconds": 0.12
+  }
+ ]
+}
