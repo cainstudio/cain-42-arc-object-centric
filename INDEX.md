@@ -4,5 +4,5 @@ Newest first. Each row links to a bundle folder with its signed `MANIFEST`, `MER
 
 | Bundle | OMEGA seal | Sealed (UTC) | Root matches seal | Study verdict |
 |---|---|---|---|---|
-| [`arcx2-object-centric-2026-12-02`](bundles/arcx2-object-centric-2026-12-02/) | OMEGA-000001659 | 2026-12-02 22:50 | yes | OBJECT_CENTRIC_NOT_SUPPORTED |
-| [`arcx-color-role-2026-12-01`](bundles/arcx-color-role-2026-12-01/) | OMEGA-000001546 | 2026-12-01 15:43 | yes | COLOR_ROLE_NOT_SUPPORTED |
+| [`arcx2-object-centric-2026-12-02`](bundles/arcx2-object-centric-2026-12-02/) | OMEGA-000002089 (replaces 1659) | 2026-12-08 | yes | OBJECT_CENTRIC_NOT_SUPPORTED |
+| [`arcx-color-role-2026-12-01`](bundles/arcx-color-role-2026-12-01/) | OMEGA-000002092 (replaces 1546) | 2026-12-08 | yes | COLOR_ROLE_NOT_SUPPORTED |

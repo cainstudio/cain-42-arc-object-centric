@@ -1,19 +1,19 @@
 [
  {
   "bundle": "arcx2-object-centric-2026-12-02",
-  "seal": "OMEGA-000001659",
+  "seal": "OMEGA-000002089",
   "verdict": "ALLOWED",
-  "sealed_at": "2026-12-02T22:50:29Z",
-  "sealed_merkle_root": "39b9fb08c1c11740e00a9e344454b27157af83a9491a836ef47570734d0f875a",
+  "sealed_at": "2026-12-08T05:12:20Z",
+  "sealed_merkle_root": "manifest-sha256:1146ab08114a6e04dd1357a13f0a5df69507a49c5f33b4a34a39f7bee307ad30",
   "root_matches": true,
   "study_verdict": "OBJECT_CENTRIC_NOT_SUPPORTED"
  },
  {
   "bundle": "arcx-color-role-2026-12-01",
-  "seal": "OMEGA-000001546",
+  "seal": "OMEGA-000002092",
   "verdict": "ALLOWED",
-  "sealed_at": "2026-12-01T15:43:27Z",
-  "sealed_merkle_root": "437c2be185bebe822582379cce946735d0ebc4149f72b8dbb9350e54ef97d89c",
+  "sealed_at": "2026-12-08T05:16:04Z",
+  "sealed_merkle_root": "manifest-sha256:bcf97597a62142f8b4ce3dcfca98ff087c5b0d27305c58e1cf0b68ec135ad5b3",
   "root_matches": true,
   "study_verdict": "COLOR_ROLE_NOT_SUPPORTED"
  }

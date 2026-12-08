@@ -4,8 +4,8 @@
   "kit": "2.1.0",
   "mode": "full",
   "bundles": 2,
-  "PASS": 0,
-  "PARTIAL": 2,
+  "PASS": 2,
+  "PARTIAL": 0,
   "UNSUPPORTED": 0,
   "BLOCKED": 0,
   "FAIL": 0,
@@ -16,30 +16,26 @@
  "results": [
   {
    "bundle": "arcx-color-role-2026-12-01",
-   "seal": "OMEGA-000001546",
+   "seal": "OMEGA-000002092",
    "listing": "MANIFEST.json",
    "files_verified": 8,
    "verifier": "verify_arcx_offline.py",
    "tail": "}",
    "verifier_state": "ok",
-   "state": "PARTIAL",
-   "reasons": [
-    "weak_root_covers_first_file_only"
-   ],
-   "seconds": 0.13
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.16
   },
   {
    "bundle": "arcx2-object-centric-2026-12-02",
-   "seal": "OMEGA-000001659",
+   "seal": "OMEGA-000002089",
    "listing": "MANIFEST.json",
    "files_verified": 7,
    "verifier": "verify_arcx2_offline.py",
    "tail": "}",
    "verifier_state": "ok",
-   "state": "PARTIAL",
-   "reasons": [
-    "weak_root_covers_first_file_only"
-   ],
+   "state": "PASS",
+   "reasons": [],
    "seconds": 0.12
   }
  ]

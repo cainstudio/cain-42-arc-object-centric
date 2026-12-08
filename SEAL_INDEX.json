@@ -3,28 +3,30 @@
  "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
  "seals": {
   "arcx2-object-centric-2026-12-02": {
-   "seal_label": "OMEGA-000001659",
-   "seal_number": 1659,
+   "seal_label": "OMEGA-000002089",
+   "seal_number": 2089,
    "verdict": "ALLOWED",
    "authorizes": true,
-   "merkle_root": "39b9fb08c1c11740e00a9e344454b27157af83a9491a836ef47570734d0f875a",
+   "merkle_root": "manifest-sha256:1146ab08114a6e04dd1357a13f0a5df69507a49c5f33b4a34a39f7bee307ad30",
    "verifier": "verify_arcx2_offline.py: exit 0 \u00b7 }",
    "ip_flagged": 0,
-   "decision_id": "fd_49629adf2bd04d1aa4405323",
-   "sealed_at": "2026-12-02T22:50:29Z",
-   "bundle": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/"
+   "decision_id": "fd_8b4c25e260a642dbb80b2a13",
+   "sealed_at": "2026-12-08T05:12:20Z",
+   "bundle": "https://clawx.click/evidence/arcx2-object-centric-2026-12-02/",
+   "supersedes": "OMEGA-000001659"
   },
   "arcx-color-role-2026-12-01": {
-   "seal_label": "OMEGA-000001546",
-   "seal_number": 1546,
+   "seal_label": "OMEGA-000002092",
+   "seal_number": 2092,
    "verdict": "ALLOWED",
    "authorizes": true,
-   "merkle_root": "437c2be185bebe822582379cce946735d0ebc4149f72b8dbb9350e54ef97d89c",
+   "merkle_root": "manifest-sha256:bcf97597a62142f8b4ce3dcfca98ff087c5b0d27305c58e1cf0b68ec135ad5b3",
    "verifier": "verify_arcx_offline.py: exit 0 \u00b7 }",
    "ip_flagged": 0,
-   "decision_id": "fd_d91f487fee754c40a29bf793",
-   "sealed_at": "2026-12-01T15:43:27Z",
-   "bundle": "https://clawx.click/evidence/arcx-color-role-2026-12-01/"
+   "decision_id": "fd_93559394390441e0a70f55ca",
+   "sealed_at": "2026-12-08T05:16:04Z",
+   "bundle": "https://clawx.click/evidence/arcx-color-role-2026-12-01/",
+   "supersedes": "OMEGA-000001546"
   }
  }
 }
